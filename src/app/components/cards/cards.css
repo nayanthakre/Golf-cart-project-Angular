@@ -1,0 +1,8 @@
+.feature-card {
+	background: var(--bs-dark);
+	color: var(--bs-white);
+	padding: 1.5rem;
+	text-transform: uppercase;
+	text-align: center;
+	border-radius: 0.5rem;
+}

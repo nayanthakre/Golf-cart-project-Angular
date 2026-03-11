@@ -1,0 +1,21 @@
+ .footer-title {
+	 margin: 0 0 0.75rem;
+	 font-size: 1rem;
+	 font-weight: 600;
+ }
+
+ .footer-list {
+	 list-style: none;
+	 padding: 0;
+	 margin: 0;
+	 display: grid;
+	 gap: 0.5rem;
+ }
+
+ .footer a:hover {
+	 text-decoration: underline !important;
+ }
+
+ .fotter-contact{
+    padding-left: 80px;
+ }

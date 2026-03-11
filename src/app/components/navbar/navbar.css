@@ -1,0 +1,29 @@
+.navbar-logo {
+	max-height: 56px;
+	width: auto;
+}
+
+.navbar-toggler {
+	border: 0;
+	padding: 0.25rem 0.5rem;
+}
+
+.navbar-toggler:focus {
+	box-shadow: none;
+}
+
+.nav-link {
+	text-transform: capitalize;
+}
+
+.icon-btn {
+	background: transparent;
+	border: 0;
+	padding: 0;
+	color: inherit;
+}
+
+.icon-btn:focus {
+	outline: none;
+	box-shadow: none;
+}
